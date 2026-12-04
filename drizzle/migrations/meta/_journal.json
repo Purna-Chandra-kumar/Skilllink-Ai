@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796361714739,
+      "tag": "0000_private_worker_locations_nearby_search",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796361791291,
+      "tag": "0001_secure_worker_location_updates",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+- Store live worker GPS coordinates in a private `worker_locations` table and expose customer discovery only through a role-checked RPC, because public worker profiles must not reveal precise coordinates.
