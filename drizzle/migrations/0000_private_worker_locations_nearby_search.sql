@@ -4,7 +4,7 @@ GRANT USAGE ON SCHEMA extensions TO authenticated, service_role;
 
 REVOKE SELECT ON public.worker_profiles FROM anon, authenticated;
 REVOKE SELECT (latitude, longitude) ON public.worker_profiles FROM anon, authenticated;
-GRANT SELECT (id, user_id, headline, experience_years, hourly_rate, rating, reviews_count, jobs_completed, is_available, is_verified, service_area, certificates, portfolio, created_at, updated_at, profession, working_hours, skills) ON public.worker_profiles TO anon, authenticated;
+GRANT SELECT (id, user_id, headline, experience_years, hourly_rate, rating, reviews_count, jobs_completed , is_available, is_verified, service_area, certificates, portfolio, created_at, updated_at, profession, working_hours, skills) ON public.worker_profiles TO anon, authenticated;
 
 CREATE TABLE public.worker_locations (
   worker_id UUID PRIMARY KEY REFERENCES public.worker_profiles(id) ON DELETE CASCADE,
